@@ -1,0 +1,16 @@
+﻿@model FeedbackPortal.Models.UserComment
+
+<h2 style="color:green;">Thank you for your feedback!</h2>
+
+<div style="border:1px solid #ddd; padding:15px; width:300px;">
+    <p><strong>Name:</strong> @Model.Name</p>
+
+    <p><strong>Comment:</strong></p>
+    <p>@Model.CommentText</p>
+</div>
+
+<br />
+
+<a asp-controller="Feedback" asp-action="Create">
+    Submit another comment
+</a>
